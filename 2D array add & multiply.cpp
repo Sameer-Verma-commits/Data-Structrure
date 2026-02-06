@@ -1,5 +1,5 @@
 #include<stdio.h>
-main()
+int main()
 {
 	int i,j,r,c,a,ch;
 	//input for order of matrix.
@@ -8,7 +8,7 @@ main()
     printf("Number of Rows: ");
 	scanf("%d",&r);
 	printf("Number of Column: ");
-	scanf("%d",&c);222
+	scanf("%d",&c);
 	int A[r][c], B[r][c], C[r][c];
 	printf("Enter Matrix A:\n");
 	//input for matrix A.
@@ -75,3 +75,4 @@ main()
     }
 	return 0;
 }
+
